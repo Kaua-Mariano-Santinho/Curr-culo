@@ -1,0 +1,143 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', system-ui, sans-serif;
+    color: white;
+}
+
+body{
+    height: 100dvh;
+    width: 100dvw;
+    overflow: hidden;
+    background: radial-gradient(circle, #100c16,#120029 50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+}
+
+#cabecalho{
+    margin-top: 10px;
+    position: relative;
+    width: 70%;
+    height: 30%;
+    background-color: #00000080;
+    display: flex;
+    border:2px solid #9d7cff;
+    border-radius: 20px;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.6);
+    overflow: hidden;
+    box-shadow: 0 3px 10px #9d7cff;
+}
+
+#nomeTitulo{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 5%;
+}
+
+#nomeTitulo h1{
+    font-size: 2rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+#nomeTitulo h3{
+    font-size: 1.2rem;
+    font-weight: 300;
+    opacity: 0.85;
+}
+
+#imgTitulo{
+    position: relative;
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#imgTitulo img{
+    width: 35%;
+    border: 3px solid white;
+    border-radius: 50%;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    transition: 0.3s ease;
+}
+
+#imgTitulo img:hover{
+    border:2px solid #9d7cff;
+}
+
+#recipiente{
+    margin-top: 15px;
+    width: 70%;
+    height: 70%;
+    display: flex;
+    flex-direction: row;
+}
+
+#barra_lateral{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 15px;
+    width: 100%;
+    height: 100%;
+}
+
+.cartao{
+    background-color: #00000080;
+    border: 2px solid #9d7cff;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    box-shadow: 0 3px 10px #9d7cff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cartao:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.7);
+}
+
+.cartao h3{
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+    border-bottom: 2px solid white;
+    padding-bottom: 5px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.cartao ul{
+    list-style: none;
+    margin-top: 10px;
+}
+
+.cartao ul li{
+    margin: 6px 0;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    opacity: 0.9;
+}
+
+.cartao a{
+    color: #9d7cff;
+    text-decoration: none;
+    font-weight: 550;
+    transition: color 0.3s ease;
+}
+
+.cartao a:hover{
+    color: #d5b8ff;
+    text-decoration: underline;
+}
